@@ -1,0 +1,501 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #252525;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+:root {
+    --yellow: #ffbd00;
+    --dark: #222222;
+    --light: #f5f5f5;
+}
+
+.section {
+    padding: 70px 8%;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 75px;
+    padding: 12px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.logo {
+    color: #222;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--yellow);
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #d99e00;
+}
+
+.nav-button {
+    background: var(--yellow);
+    color: #222;
+    text-decoration: none;
+    padding: 11px 20px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+
+/* HERO BANNER */
+
+.hero {
+    min-height: 520px;
+    background:
+        linear-gradient(90deg,
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.05)),
+        url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.offer {
+    color: var(--yellow);
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--yellow);
+    color: #222;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ABOUT */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 5px;
+    display: block;
+}
+
+.about-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    color: #1598b5;
+    text-decoration: none;
+}
+
+
+/* PROMOTION */
+
+.promotion {
+    background: var(--yellow);
+    padding: 55px 10%;
+    text-align: center;
+}
+
+.promotion h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.promotion p {
+    max-width: 750px;
+    margin: auto auto 15px;
+}
+
+.promotion a {
+    color: #222;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* NOTICE */
+
+.notice {
+    background: #ff812d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading > p {
+    color: #d49c00;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.section-heading span {
+    color: #777;
+}
+
+
+/* CAR COLLECTION */
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    text-align: center;
+    border: 1px solid #eeeeee;
+    border-radius: 7px;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px #00000015;
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.car-card h3 {
+    font-size: 21px;
+}
+
+.price {
+    color: #bd3535;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.car-info {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.car-card button,
+.contact button {
+    background: var(--yellow);
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.car-card button:hover,
+.contact button:hover {
+    background: #e6a900;
+}
+
+.all-cars {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    background: var(--yellow);
+    color: #222;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* SERVICES */
+
+.services {
+    background: #f7f7f7;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #fff8e6;
+}
+
+.contact h2 {
+    font-size: 32px;
+}
+
+.contact p {
+    margin: 12px 0 20px;
+    color: #666;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 55px 8% 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.footer-container p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.footer-container h3 {
+    margin-bottom: 15px;
+}
+
+.footer-container a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-container a:hover {
+    color: var(--yellow);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 18px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 200;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .car-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .navbar {
+        padding: 12px 5%;
+    }
+
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 45px 7%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .car-container,
+    .service-container,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .car-card img {
+        height: 190px;
+    }
+
+    .promotion h2,
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
